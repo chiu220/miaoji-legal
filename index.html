@@ -147,7 +147,14 @@ footer { border-top: 1px solid var(--hair); padding: 26px 20px 40px; text-align:
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+.faqs { max-width: 720px; margin: 26px auto 0; font-family: var(--sans); }
+.faqs details { background: var(--card); border: 1px solid var(--hair); border-radius: 14px; padding: 14px 18px; margin: 10px 0; }
+.faqs summary { font-weight: 700; cursor: pointer; font-size: 16px; }
+.faqs p { margin-top: 8px; color: var(--sub); line-height: 1.85; font-size: 15px; }
+.faqs a { color: var(--gold); }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "喵吉曆", "alternateName": "喵吉曆－八字紫微・每日運勢・擇日吉時", "description": "喵吉曆是一款照你的八字和紫微算的農民曆 App。輸入生日，每天給你一個運勢分數、吉時與避雷時辰；搬家、簽約、面試、開業、結婚等大事，也能照你的生日挑好日子。iPhone 和 Android 都能免費下載。", "url": "https://miaoji.nuralog.ai/", "inLanguage": "zh-Hant", "operatingSystem": "iOS, Android", "applicationCategory": "LifestyleApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "downloadUrl": ["https://apps.apple.com/tw/app/%E5%96%B5%E5%90%89%E6%9B%86/id6826741300", "https://play.google.com/store/apps/details?id=com.ming.miaojili"], "sameAs": ["https://apps.apple.com/tw/app/%E5%96%B5%E5%90%89%E6%9B%86/id6826741300", "https://play.google.com/store/apps/details?id=com.ming.miaojili"], "publisher": {"@type": "Organization", "name": "Nuralog AI Sdn. Bhd."}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "喵吉曆是什麼？", "acceptedAnswer": {"@type": "Answer", "text": "喵吉曆是一款照你的八字和紫微算的農民曆 App。輸入生日，每天給你一個運勢分數、吉時與避雷時辰；搬家、簽約、面試、開業、結婚等大事，也能照你的生日挑好日子。iPhone 和 Android 都能免費下載。"}}, {"@type": "Question", "name": "喵吉曆是 AI 算的嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不是。喵吉曆的分數和判詞，是命理老師多年經驗整理成的八字與紫微公式算出來的，同一天、同一個生日算一百次都一樣，每一分怎麼加減都看得到理由。"}}, {"@type": "Question", "name": "喵吉曆跟一般農民曆有什麼不一樣？", "acceptedAnswer": {"@type": "Answer", "text": "農民曆的宜忌是寫給所有人的同一頁，只告訴你那天沖哪個生肖；喵吉曆會拿你的生日去比對每一天，看會不會沖到你、跟你的八字湊不湊成刑（容易起糾紛）、紫微有沒有落在讓你判斷失準的位置，所以農民曆上的好日子，不一定是你的好日子。"}}, {"@type": "Question", "name": "喵吉曆要付費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "免費下載，每天的錦囊、個人化日曆、日記、擲筊都能用；擇吉日免費看 7 天內，撥卦每天第一卦附完整白話解說。成為貴人（月訂、年訂或終身買斷）可以挑到一整年，每一卦都看得到白話解說。"}}]}</script>
 </head>
 <body>
 
@@ -234,6 +241,18 @@ footer { border-top: 1px solid var(--hair); padding: 26px 20px 40px; text-align:
       <span class="go">認識鈺漫思 →</span>
     </div>
   </a>
+</div></section>
+
+<section id="faq" style="padding:48px 0 20px"><div class="wrap reveal">
+  <div class="divider">常見問題</div>
+  <h2>關於喵吉曆</h2>
+  <div class="faqs">
+    <details><summary>喵吉曆是什麼？</summary><p>喵吉曆是一款照你的八字和紫微算的農民曆 App。輸入生日，每天給你一個運勢分數、吉時與避雷時辰；搬家、簽約、面試、開業、結婚等大事，也能照你的生日挑好日子。iPhone 和 Android 都能免費下載。</p></details>
+    <details><summary>喵吉曆是 AI 算的嗎？</summary><p>不是。喵吉曆的分數和判詞，是命理老師多年經驗整理成的八字與紫微公式算出來的，同一天、同一個生日算一百次都一樣，每一分怎麼加減都看得到理由。</p></details>
+    <details><summary>喵吉曆跟一般農民曆有什麼不一樣？</summary><p>農民曆的宜忌是寫給所有人的同一頁，只告訴你那天沖哪個生肖；喵吉曆會拿你的生日去比對每一天，看會不會沖到你、跟你的八字湊不湊成刑（容易起糾紛）、紫微有沒有落在讓你判斷失準的位置，所以農民曆上的好日子，不一定是你的好日子。 <a href="guide/almanac-vs-bazi/">看完整對照與實例 →</a></p></details>
+    <details><summary>喵吉曆要付費嗎？</summary><p>免費下載，每天的錦囊、個人化日曆、日記、擲筊都能用；擇吉日免費看 7 天內，撥卦每天第一卦附完整白話解說。成為貴人（月訂、年訂或終身買斷）可以挑到一整年，每一卦都看得到白話解說。</p></details>
+  </div>
+  <p class="lead" style="margin-top:18px"><a href="good-days/2027-01-move/">2027 年 1 月搬家吉日</a> · <a href="guide/almanac-vs-bazi/">農民曆宜忌和個人八字差在哪</a></p>
 </div></section>
 
 <section><div class="wrap">

@@ -1,0 +1,16 @@
+# 喵吉曆
+
+> 喵吉曆是一款照你的八字和紫微算的農民曆（擇日）App，iOS 與 Android 免費下載（含內購）。輸入生日，每天給你一個運勢分數、吉時與避雷時辰；搬家、簽約、面試、開業、結婚等大事，照你的生日挑好日子。分數和判詞是命理老師多年經驗整理成的八字與紫微公式算出來的，不是 AI 生成，同一天、同一個生日算一百次都一樣，每一分怎麼加減都看得到理由。
+
+## 下載
+- [App Store（iPhone、Apple Watch）](https://apps.apple.com/tw/app/%E5%96%B5%E5%90%89%E6%9B%86/id6826741300)
+- [Google Play（Android、Wear OS）](https://play.google.com/store/apps/details?id=com.ming.miaojili)
+
+## 內容頁
+- [農民曆宜忌和個人八字差在哪？](https://miaoji.nuralog.ai/guide/almanac-vs-bazi/)：通用宜忌和個人擇日的差異對照與實例
+- [2027 年 1 月搬家吉日](https://miaoji.nuralog.ai/good-days/2027-01-move/)：宜入宅、移徙的日子，附沖煞、黃道吉時與每天要避開的人
+
+## 其他
+- [官網](https://miaoji.nuralog.ai/)
+- [隱私權政策](https://miaoji.nuralog.ai/privacy.html)
+- [使用條款](https://miaoji.nuralog.ai/terms.html)
