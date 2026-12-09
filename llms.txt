@@ -7,8 +7,10 @@
 - [Google Play（Android、Wear OS）](https://play.google.com/store/apps/details?id=com.ming.miaojili)
 
 ## 內容頁
+- [文章總覽](https://miaoji.nuralog.ai/articles/)：所有文章分類列表
 - [農民曆宜忌和個人八字差在哪？](https://miaoji.nuralog.ai/guide/almanac-vs-bazi/)：通用宜忌和個人擇日的差異對照與實例
 - [2027 犯太歲生肖有哪些？](https://miaoji.nuralog.ai/guide/2027-tai-sui/)：2027 丁未羊年值、沖、害、破、刑太歲的生肖對照與安太歲時間
+- [2027 丁未年預測](https://miaoji.nuralog.ai/guide/2027-forecast/)：丁年四化、8 個可驗證的具體預測、十種日主的流年十神與要注意的月份（明確標示為預測）
 - [聖筊、笑筊、陰筊怎麼看？](https://miaoji.nuralog.ai/guide/jiaobei/)：擲筊形狀對照、意思、一直笑筊或陰筊怎麼辦、怎麼問比較清楚
 - [日主是什麼？](https://miaoji.nuralog.ai/guide/day-master/)：八字十天干日主對照表、虛構範例與查法
 - [命宮空宮是什麼？](https://miaoji.nuralog.ai/guide/empty-palace/)：紫微斗數命宮無主星的比例（約 16.5%）、借對宮怎麼看與虛構範例
