@@ -7,8 +7,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>喵吉曆 — 使用條款</title>
 <link rel="stylesheet" href="style.css">
+<style id="sitenav-css">
+/* 頂部列:跟首頁同一套(位置、字體、免費下載 CTA),改這裡要跟 legal/index.html、app/scripts/aeo-pages.mjs 一起改 */
+.sitenav{position:sticky;top:0;z-index:40;width:100%;background:rgba(246,240,228,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(58,50,43,.14)}
+.sitenav .nwrap{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:56px}
+.sitenav .logo{display:flex;align-items:center;gap:8px;font-family:"Noto Serif TC","Songti TC",serif;font-weight:900;font-size:18px;letter-spacing:.12em;text-decoration:none;color:#3a322b}
+.sitenav .logo img{width:26px;height:39px;object-fit:contain}
+.sitenav .links{display:flex;gap:22px;font:500 14px "PingFang TC","Noto Sans TC",sans-serif}
+.sitenav .links a{text-decoration:none;color:#7a7064}
+.sitenav .dl{font:700 13.5px "PingFang TC","Noto Sans TC",sans-serif;background:#3a322b;color:#f6f0e4;padding:8px 16px;border-radius:999px;text-decoration:none}
+@media (max-width:720px){.sitenav .links{display:none}}
+</style>
 </head>
 <body>
+<nav class="sitenav"><div class="nwrap">
+  <a class="logo" href="/"><img src="/cat-greeting.webp" alt="" width="26" height="39">喵吉曆</a>
+  <div class="links"><a href="/#shots">看看畫面</a><a href="/#features">功能</a><a href="/#why">為什麼不一樣</a><a href="/try/quiz/">心理測驗</a><a href="/articles/">文章</a></div>
+  <a class="dl" id="navDl" href="/#get">免費下載</a>
+</div></nav>
+<script>(function(){var u=navigator.userAgent,a=document.getElementById('navDl');if(/iPhone|iPad|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1))a.href='https://apps.apple.com/tw/app/%E5%96%B5%E5%90%89%E6%9B%86/id6826741300';else if(/Android/i.test(u))a.href='https://play.google.com/store/apps/details?id=com.ming.miaojili'})()</script>
 <header class="site">
   <div class="logo">🐱</div>
   <h1>喵吉曆 使用條款</h1>

@@ -12,6 +12,9 @@
 <meta property="og:url" content="https://miaoji.nuralog.ai/guide/2027-forecast/">
 <meta property="og:image" content="https://miaoji.nuralog.ai/try/quiz/og.jpg">
 <meta name="theme-color" content="#f6f0e4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"2027 年是什麼年？從什麼時候開始算？","acceptedAnswer":{"@type":"Answer","text":"2027 年是丁未年（羊年），納音天河水。命理上從 2027 年 2 月 4 日立春（9:46）開始算，不是從元旦或農曆新年。"}},{"@type":"Question","name":"2027 丁年紫微四化是什麼？","acceptedAnswer":{"@type":"Answer","text":"丁年四化是太陰化祿、天同化權、天機化科、巨門化忌。這四顆星落在你命盤的哪一宮，2027 年那個面向就特別有感。"}},{"@type":"Question","name":"2027 年哪些生肖犯太歲？","acceptedAnswer":{"@type":"Answer","text":"屬羊（值太歲／本命年）、屬牛（沖太歲兼刑太歲）、屬鼠（害太歲）、屬狗（破太歲兼刑太歲）。完整說明在〈2027 犯太歲生肖一覽〉。"}},{"@type":"Question","name":"這篇的預測準嗎？","acceptedAnswer":{"@type":"Answer","text":"這篇就是預測：用八字與紫微的傳統規則推演，不保證一定發生。我們把推斷寫得具體，2027 年底會回來一條一條對答案。"}},{"@type":"Question","name":"喵吉曆是 AI 算的嗎？","acceptedAnswer":{"@type":"Answer","text":"不是。喵吉曆的分數和判詞，是命理老師多年經驗整理成的八字與紫微公式算出來的，同一天、同一個生日算一百次都一樣，每一分怎麼加減都看得到理由。"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2027 丁未年預測：從八字與紫微看大環境走勢，和你自己的這一年","description":"2027 丁未年（納音天河水）預測：丁年四化太陰化祿、天同化權、天機化科、巨門化忌，8 個可驗證的具體預測、十種日主的流年十神與要注意的月份。","inLanguage":"zh-Hant","dateModified":"2026-12-09","mainEntityOfPage":"https://miaoji.nuralog.ai/guide/2027-forecast/","publisher":{"@type":"Organization","name":"喵吉曆","url":"https://miaoji.nuralog.ai"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"喵吉曆","item":"https://miaoji.nuralog.ai/"},{"@type":"ListItem","position":2,"name":"年度預測","item":"https://miaoji.nuralog.ai/guide/2027-forecast/"},{"@type":"ListItem","position":3,"name":"2027 丁未年預測","item":"https://miaoji.nuralog.ai/guide/2027-forecast/"}]}</script>
@@ -65,8 +68,15 @@ td.d{font-size:17px;padding-top:8px;border-bottom:1px solid var(--hair);padding-
 td[data-l]::before{content:attr(data-l);display:block;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em}
 td.d[data-l]::before{display:none}
 }
-header.top .hdr{display:flex;justify-content:space-between;align-items:center}
-header.top .hnav a{font-family:var(--sans);font-size:15px;font-weight:700;margin-left:18px;color:var(--ink)}
+/* 頂部列:跟首頁同一套(位置、字體、免費下載 CTA 都一樣) */
+.nav{position:sticky;top:0;z-index:20;background:rgba(246,240,228,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.nav .nwrap{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:56px}
+.nav .logo{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-weight:900;font-size:18px;letter-spacing:.12em;text-decoration:none;color:var(--ink)}
+.nav .logo img{width:26px;height:39px;object-fit:contain}
+.nav .links{display:flex;gap:22px;font:500 14px var(--sans)}
+.nav .links a{text-decoration:none;color:var(--sub)}
+.nav .dl{font:700 13.5px var(--sans);background:var(--ink);color:var(--paper);padding:8px 16px;border-radius:999px;text-decoration:none}
+@media (max-width:720px){.nav .links{display:none}}
 .alist{list-style:none;margin:10px 0;padding:0}
 .alist li{background:var(--card);border-radius:12px;padding:14px 16px;margin:10px 0}
 .alist a{font-weight:700;font-size:16.5px;text-decoration:none}
@@ -75,7 +85,11 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:30px 18px 40px;
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap hdr"><a href="/">喵吉曆</a><nav class="hnav"><a href="/articles/">文章</a><a href="/good-days/">每月好日子</a></nav></div></header>
+<nav class="nav" id="nav"><div class="nwrap">
+  <a class="logo" href="/"><img src="/cat-greeting.webp" alt="" width="26" height="39">喵吉曆</a>
+  <div class="links"><a href="/#shots">看看畫面</a><a href="/#features">功能</a><a href="/#why">為什麼不一樣</a><a href="/try/quiz/">心理測驗</a><a href="/articles/">文章</a></div>
+  <a class="dl" id="navDl" href="#get">免費下載</a>
+</div></nav>
 <main class="wrap">
 <nav class="crumb"><a href="/">喵吉曆</a> › <a href="/guide/2027-forecast/">年度預測</a> › <a href="/guide/2027-forecast/">2027 丁未年預測</a></nav>
 <div class="kicker">年度預測</div>
@@ -152,7 +166,7 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:30px 18px 40px;
 <details open><summary>這篇的預測準嗎？</summary><p>這篇就是預測：用八字與紫微的傳統規則推演，不保證一定發生。我們把推斷寫得具體，2027 年底會回來一條一條對答案。</p></details>
 <details open><summary>喵吉曆是 AI 算的嗎？</summary><p>不是。喵吉曆的分數和判詞，是命理老師多年經驗整理成的八字與紫微公式算出來的，同一天、同一個生日算一百次都一樣，每一分怎麼加減都看得到理由。</p></details>
 </div>
-<div class="cta">
+<div class="cta" id="get">
 <b>想知道你的 2027？</b>
 <p>下載喵吉曆輸入生日，看丁年四化落在你命盤哪一宮、2027 每一天幾分、哪幾天適合做大事。</p>
 <div class="stores">
@@ -162,5 +176,11 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:30px 18px 40px;
 </div>
 </main>
 <footer>喵吉曆 © 2026 · 運勢與擇日結果為傳統民俗參考，重大決策請以專業意見為準 · 最後更新 2026-12-09<br>Apple 和 Apple 標誌是 Apple Inc. 在美國及其他國家和地區註冊的商標，App Store 是 Apple Inc. 的服務標誌。Google Play 和 Google Play 標誌是 Google LLC 的商標。</footer>
+<script>
+// 「免費下載」:跟首頁一樣,認得出的手機直接開對的商店,電腦捲到頁尾的下載區
+const ua = navigator.userAgent, navDl = document.getElementById('navDl')
+if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) navDl.href = 'https://apps.apple.com/tw/app/%E5%96%B5%E5%90%89%E6%9B%86/id6826741300'
+else if (/Android/i.test(ua)) navDl.href = 'https://play.google.com/store/apps/details?id=com.ming.miaojili'
+</script>
 </body>
 </html>
