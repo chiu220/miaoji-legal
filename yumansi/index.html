@@ -7,7 +7,7 @@
 <!-- 鈺漫思藝名主頁(2026-11-26):社群簡介的「作品」連結;sameAs 讓搜尋引擎把各帳號認成同一人。不放本名、長相、地點。
      版面:深色直書大名(A「墨」)+ 籤紙(C「籤」);滑鼠一律用箭頭,不用手指(命主要求) -->
 <title>鈺漫思|紫微・八字</title>
-<meta name="description" content="鈺漫思,研究紫微、八字,把這些老學問做成好用的工具。命理不是拿來怕的,是拿來用的。作品:喵吉曆。">
+<meta name="description" content="鈺漫思,研究紫微、八字,把這些老學問做成好用的工具。命理不是拿來怕的,是拿來用的。作品:喵吉曆、祿時。">
 <link rel="canonical" href="https://miaoji.nuralog.ai/yumansi/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="鈺漫思|紫微・八字">
@@ -60,6 +60,15 @@
         "https://apps.apple.com/tw/app/%E5%96%B5%E5%90%89%E6%9B%86/id6826741300",
         "https://play.google.com/store/apps/details?id=com.ming.miaojili"
       ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://lushi.nuralog.ai/#app",
+      "name": "祿時",
+      "url": "https://lushi.nuralog.ai/",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "LifestyleApplication",
+      "creator": { "@id": "https://miaoji.nuralog.ai/yumansi/#person" }
     }
   ]
 }
@@ -132,7 +141,15 @@ section { max-width: 760px; margin: 0 auto; padding: 100px 20px; }
 .work p { font: 400 15px/1.8 var(--sans); color: #d8cfbf; max-width: 30em; }
 .work .go { display: inline-block; margin-top: 16px; font: 700 14px var(--sans); border: 1px solid rgba(239, 230, 212, .5); padding: 10px 18px; border-radius: 999px; transition: background .3s, color .3s; }
 .work:hover .go { background: var(--ink); color: var(--bg); }
-.more { margin-top: 18px; font: 400 14px var(--sans); color: var(--mute); }
+.work + .work { margin-top: 22px; }
+/* 祿時卡:米白底、深藍字,跟祿時官網同一套 */
+.work.light::after { background: linear-gradient(transparent 30%, rgba(244, 239, 228, .96) 72%); }
+@media (min-width: 700px) { .work.light::after { background: linear-gradient(90deg, rgba(244, 239, 228, .97) 32%, rgba(244, 239, 228, 0) 58%); } .work.light .t { right: 50%; } }
+.work.light h3, .work.light p { color: #141227; }
+.work.light .no, .work.light .soon { color: #a8884a; }
+.work.light .go { border-color: rgba(20, 18, 39, .5); color: #141227; }
+.work.light:hover .go { background: #141227; color: #f4efe4; }
+.work .soon { display: inline-block; margin-left: 10px; font: 500 12px var(--sans); color: var(--gold); letter-spacing: .1em; }
 
 /* ── 找到我 ── */
 .links a { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 24px 0; border-top: 1px solid var(--hair); transition: padding .3s, color .3s; }
@@ -198,7 +215,15 @@ footer { text-align: center; padding: 30px 20px 50px; font: 400 12px/1.9 var(--s
       <span class="go">去看看 →</span>
     </div>
   </a>
-  <p class="more">No.02,正在做。</p>
+  <a class="work light" href="https://lushi.nuralog.ai/">
+    <img src="lushi.webp" alt="祿時的今日財運與財運月曆畫面" loading="lazy" style="object-position: 82% 30%">
+    <div class="t">
+      <div class="no">No.02</div>
+      <h3>祿時</h3>
+      <p>用你的紫微命盤看每天的財運:進財、入庫、偏財、投資心態,細到時辰。該出手、該收手,都直說。</p>
+      <span class="go">去看看 →</span><span class="soon">即將上架</span>
+    </div>
+  </a>
 </section>
 
 <section class="reveal" data-reveal>
